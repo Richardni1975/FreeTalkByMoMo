@@ -1,0 +1,8 @@
+{
+  "plugins": [],
+  "categories": {
+    "correctness": "off"
+  },
+  "jsPlugins": [],
+  "rules": {}
+}
